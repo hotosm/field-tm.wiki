@@ -1,6 +1,7 @@
 # Welcome to the field mapping wiki!
 
-**What is ONE thing all the greatest solutions out there have in common?** They never forget the people they are building for (^^)
+**What is ONE thing all the greatest solutions out there have in common?** 
+They never forget the people they are building for (^^)
 
 So who are we building field mapping solutions for? In short:
 * The field mapping manager (coordinating field mapping)
