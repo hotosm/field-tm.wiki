@@ -14,20 +14,23 @@ Below is an overview of the user flow of the field mapper, the mapping coordinat
 
 ![Screenshot 2022-10-10 at 14 14 23](https://user-images.githubusercontent.com/107098623/194864145-598d6212-9e0b-4c9d-ba90-92e5cd3fa488.png)
 
-# The field mapper
+# The field mapper (data collection):
 
 Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535074723879&cot=14)  to learn each consideration and need the field mapper has. A sneak-peek here:   
 
 ![Screenshot 2022-10-10 at 14 29 53](https://user-images.githubusercontent.com/107098623/194867381-53813f19-71b1-4342-866f-10c963b7460b.png)
 
-# The field mapping manager
+# The field mapping manager (data coordination):
 
 Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535077658755&cot=14) to see all the steps a field mapping coordinator or manager goes through. A sneak-peek here: 
 
 ![Screenshot 2022-10-10 at 13 48 40](https://user-images.githubusercontent.com/107098623/194859584-31dae52a-e918-4cd8-9071-24791750d6bb.png)
 
-# The validator
+# The validator (data quality):
 
-Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535077160536&cot=14) to see all the steps a field mapping coordinator or manager goes through. A sneak-peek here: 
+Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535077160536&cot=14) to see all the steps a field mapping coordinator or manager goes through. A sneak-peek below. 
+* See also all steps of validation [>>in this training guide<<](https://hotosm.github.io/pdc-documentation/en/pages/04-data-validation-and-quality-assurance/02-penggunaan-josm-untuk-validasi-data-survei/josm-for-validating-survey-data/) 
+* See also global validator Becky's OSM diary which features:
+["Common Feedback I give while Validating Building Projects"](https://www.openstreetmap.org/user/Becky%20Candy/diary)
 
 ![Screenshot 2022-10-10 at 14 45 39](https://user-images.githubusercontent.com/107098623/194870234-fa9497cb-d9e4-43ff-b7dd-ad731f8be488.png)
