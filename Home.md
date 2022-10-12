@@ -24,11 +24,15 @@ Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?move
 
 Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535077658755&cot=14) to see all the steps a field mapping coordinator or manager goes through. A sneak-peek here: 
 
+* See also data collection approach [>>in this training guide<<](https://hotosm.github.io/pdc-documentation/en/pages/01-osm-field-surveyor-guideliness/01-metodologi-pengumpulan-data/01_metodologi_pengumpulan_data/) 
+
+
 ![Screenshot 2022-10-10 at 13 48 40](https://user-images.githubusercontent.com/107098623/194859584-31dae52a-e918-4cd8-9071-24791750d6bb.png)
 
 # The validator (data quality):
 
 Click on [this virtual whiteboard](https://miro.com/app/board/uXjVPX4XLcI=/?moveToWidget=3458764535077160536&cot=14) to see all the steps a field mapping coordinator or manager goes through. A sneak-peek below. 
+
 * See also all steps of validation [>>in this training guide<<](https://hotosm.github.io/pdc-documentation/en/pages/04-data-validation-and-quality-assurance/02-penggunaan-josm-untuk-validasi-data-survei/josm-for-validating-survey-data/) 
 * See also global validator Becky's OSM diary which features:
 ["Common Feedback I give while Validating Building Projects"](https://www.openstreetmap.org/user/Becky%20Candy/diary)
