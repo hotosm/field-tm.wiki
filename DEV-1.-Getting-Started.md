@@ -29,13 +29,34 @@ Environmental variables are used throughout this project. To get started, create
 
 Your env should look like this 
 
+    # copy to .env and set variables
+    FLASK_ENV=testing
+    WEB_DOMAIN=fmtm.localhost
+    METRICS_DOMAIN=
+    METRICS_LOGIN=
+
+    DB_USER=fmtm
+    DB_PASSWORD=fmtm
+    DB_NAME=fmtm
+
+    FLASK_APP=src/web/__init__.py
+    FLASK_ENV=${FLASK_ENV}
+    WEB_DOMAIN=${WEB_DOMAIN}
+    API_URL=http://localhost:8000
+
+    # DB_URL is in the format: postgresql+psycopg2://{user}:{password}@{dockerhostname}:{port}
+    # Used for docker deployment
+    DB_URL = 'postgresql+psycopg2://fmtm:fmtm@db:5432'
+    # Used for local deployment
+    LOCAL_DB_URL = 'postgresql+psycopg2://fmtm:fmtm@localhost:5432/fmtm'
+
+    # DB variables needed for OSM
     OSM_CLIENT_ID=
     OSM_CLIENT_SECRET=
     OSM_URL=https://www.openstreetmap.org
     OSM_SCOPE=read_prefs
-    OSM_LOGIN_REDIRECT_URI=http://127.0.0.1:8000/auth/callback/
+    OSM_LOGIN_REDIRECT_URI={API_URL}/auth/callback/
     OSM_SECRET_KEY=
-    DB_URL=postgresql://{db_username}:{db_password}@{host_server}:{db_server_port}/{database_name}
 
 
 ### Setup OSM OAUTH 2.0
