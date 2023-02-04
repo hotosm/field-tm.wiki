@@ -69,11 +69,13 @@ To run the demo frontend, from the command line:
 4. Install frontend dependencies with: `pip install -r src/web/requirements.txt`
 5. Set env variables with: 
     ```
-    export FLASK_APP=src/web/__init__.py
+    export FLASK_APP=src/web/**init**.py
     export WEB_DOMAIN=${WEB_DOMAIN}
-    export API_URL=http://localhost:8000
-    FLASK_DEBUG=1 #auto reloading on change
-    ```
+    export API_URL=http&#x3A;//localhost:8000
+    FLASK_DEBUG=1
+    ````
+
+    > NOTE: FLASK_DEBUG ensures auto reloading on change
 
 6. Run the demo frontend (a flask app) with: `python3 src/web/manage_nf.py run`
 
