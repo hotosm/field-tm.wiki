@@ -130,12 +130,14 @@ Clone the Git repo for the fmtm with `git clone https://github.com/hotosm/fmtm.g
 
 #### Python stuff
 
+If running with docker, you shouldn't need to install dependencies, but in case you do:
+
     sudo apt install python3-pip
     sudo apt install libpq-dev
 
 ### Set up the environment and utilities to launch
 
-> NOTE: You will need two domains. The WEB_DOMAIN is where the Pilot frontend will be hosted, and the API_URL is where the API will be hosted.
+> NOTE: You will need two domains. The `WEB_DOMAIN` is where the Pilot frontend will be hosted, and the `API_URL` is where the API will be hosted.
 
 Create the env file from the example with `cp .env.example .env`. Edit that file to contain the needed environment variables. (It should look like the config here: [Create an .env File](https://github.com/hotosm/fmtm/wiki/DEV-1.-Getting-Started#create-an-env-file)).
 
