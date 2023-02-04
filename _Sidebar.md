@@ -1,10 +1,10 @@
 ## [Home](https://github.com/hotosm/fmtm/wiki)
 
-### [About](https://github.com/hotosm/fmtm/wiki/About)
+[About](https://github.com/hotosm/fmtm/wiki/About)
 
-### [Code of Conduct](https://github.com/hotosm/fmtm/wiki/Code-of-Conduct)
+[Code of Conduct](https://github.com/hotosm/fmtm/wiki/Code-of-Conduct)
 
-### [Contribution](https://github.com/hotosm/fmtm/wiki/Contribution)
+[Contribution](https://github.com/hotosm/fmtm/wiki/Contribution)
 
 ## For Developers:
 
