@@ -136,28 +136,14 @@ Clone the Git repo for the fmtm with `git clone https://github.com/hotosm/fmtm.g
 
 ### Set up the environment and utilities to launch
 
-Create the env file from the example with `cp .env.example .env`. Edit that file to contain the needful (it should look like this):
+Create the env file from the example with `cp .env.example .env`. Edit that file to contain the needed environment variables. (It should look like the config here: [Create an .env File](https://github.com/hotosm/fmtm/wiki/DEV-1.-Getting-Started#create-an-env-file)).
 
-    # copy to .env and set variables
-    FLASK_ENV=development
-    WEB_DOMAIN=<domain name>
-    METRICS_DOMAIN=fmtm-metrics.<domain name>
+> NOTE: You will need two domains. The WEB_DOMAIN is where the Pilot frontend will be hosted, and the API_URL is where the API will be hosted.
 
-    # To generate login:
-    # echo $(htpasswd -nb testuser password) | sed -e s/\\$/\\$\\$/g
-    METRICS_LOGIN=
 
-    DB_USER=fmtm
-    DB_PASSWORD=fmtm
-    DB_NAME=fmtm
-
-Create a script to set some local variables and launch the FMTM. Call it `run-prod.sh`. It should contain:
+You may want to create a script to set some local variables and launch the FMTM. Call it `run-prod.sh`. It should contain:
 
     #!/bin/bash
-
-    export WEB_DOMAIN=fieldmappingtm.org
-    export METRICS_DOMAIN=fmtm-metrics.fieldmappingtm.org
-    export METRICS_LOGIN=testuser:<hashed_stuff>
 
     docker compose -f docker-compose.prod.yml up -d
 
