@@ -8,10 +8,10 @@
 
 ## For Developers:
 
-[DEV 1. Getting Started](https://github.com/hotosm/fmtm/wiki/DEV-1.-Getting-Started)
+[1. Getting Started](https://github.com/hotosm/fmtm/wiki/DEV-1.-Getting-Started)
 
-[DEV 2: Deployment](https://github.com/hotosm/fmtm/wiki/DEV-2:-Deployment)
+[2: Deployment](https://github.com/hotosm/fmtm/wiki/DEV-2:-Deployment)
 
-[DEV 3. Database Tips](https://github.com/hotosm/fmtm/wiki/DEV-3.-Database-Tips)
+[3. Database Tips](https://github.com/hotosm/fmtm/wiki/DEV-3.-Database-Tips)
 
-[DEV 4. Docker Tips](https://github.com/hotosm/fmtm/wiki/DEV-4.-Docker-Tips)
+[4. Docker Tips](https://github.com/hotosm/fmtm/wiki/DEV-4.-Docker-Tips)
