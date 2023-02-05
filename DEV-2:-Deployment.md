@@ -69,9 +69,9 @@ To run the demo frontend, from the command line:
 4. Install frontend dependencies with: `pip install -r src/web/requirements.txt`
 5. Set env variables with: 
     ```
-    export FLASK_APP=src/web/**init**.py
+    export FLASK_APP=src/web/__init__.py
     export WEB_DOMAIN=${WEB_DOMAIN}
-    export API_URL=http&#x3A;//localhost:8000
+    export API_URL=http://localhost:8000
     FLASK_DEBUG=1
     ````
 
