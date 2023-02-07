@@ -1,8 +1,5 @@
 # Welcome to the field mapping wiki!
 
-## Key docs:
-[Overview & timeline: Field Mapping Tasking Manager (FMTM)](https://docs.google.com/presentation/d/1UrBG1X4MXwVd8Ps498FDlAYvesIailjjPPJfR_B4SUs/edit#slide=id.g15c1f409958_0_0) 
-
 ## User research
 
 **What is ONE thing all the greatest solutions out there have in common?** 
