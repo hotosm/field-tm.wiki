@@ -1,9 +1,10 @@
 # Welcome to the field mapping wiki!
 
 **What is ONE thing all the greatest solutions out there have in common?** 
-They never forget the people they are building for (^^)
 
-So who are we building field mapping solutions for? In short:
+They put people first - never forgetting about the people they are building the solutions with and for (^^)
+
+**So who are we building field mapping solutions for? In short:**
 * The field mapping manager (coordinating field mapping)
 * The field mapper (collecting data)
 * The validator (quality checking the data)
