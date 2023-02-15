@@ -7,7 +7,7 @@ You can see an overview of the project and the process we have gone through in d
 
 There are many ways to contribute to the Field Mapping Tasking Manager (FMTM).
 
-We are currently asking for your contributions to the side project on building an emergency version of FMTM using the tools from within the (FMTM) code base. **We are calling for 4 developers to work with us on this for 2 weeks (see poster below and [register your interest here](https://tinyurl.com/y8uv4ed4)).** We are also hiring contractors for longer-term contracts to develop the core FMTM tool simultaneously, so we would also like to invite you into our pool of candidates. 
+We are currently asking for your contributions to the side project on building FMTM response support using the tools from within the (FMTM) code base. **We are calling for 4 developers to work with us on this for 2 weeks (see poster below and [register your interest here](https://tinyurl.com/y8uv4ed4)).** We are also hiring contractors for longer-term contracts to develop the core FMTM tool simultaneously, so we would also like to invite you into our pool of candidates. 
 ![image](https://user-images.githubusercontent.com/98902727/218811775-ae865f5c-ad6d-482f-b40f-4beb3acf2dc4.png)
 
 
