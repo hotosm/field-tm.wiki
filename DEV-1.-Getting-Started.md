@@ -1,15 +1,9 @@
 # Overview
 
 The FMTM codebase consists of:
+
 - An API backend in FastAPI (code in: `src/backend`)
 - A frontend website (soon to be a PWA) in react (code in: `src/frontend`)
-- A demo frontend that was used for initial presentations and basic user testing (code in: `src/web`)
-
-> NOTE: demo is deprecated and will be removed when feature parity is reached in the react frontend.
-
-Additionally, there are two submodules:
-- [odkconvert]() - Used for interacting with Xforms and ODK
-- [fmtm-wiki]() - Used for documentation. The documentation you're reading right now in fact!
 
 ![FMTM Dataflow Diagram](https://github.com/hotosm/fmtm/blob/main/docs/dataflow.dia)
 
@@ -17,63 +11,44 @@ Additionally, there are two submodules:
 
 ## Get project code
 
-1. Clone the project, including submodules. 
+1. Clone the project `git clone https://github.com/hotosm/fmtm.git`
 
 ## Setup your local environment
 
-### Create an `.env` File 
+### Setup OSM OAUTH 2.0
+
+The FMTM uses OAUTH2 with OSM to authenticate users. To properly configure your FMTM project, you will need to create keys for OSM.
+
+1. Login to OSM , Click on My Settings and register your local fmtm backend app to Oauth2applications
+
+2. Put your login redirect url as `http://127.0.0.1:8000/auth/callback/` , For Production replace the URL as production API Url
+
+<img width="716" alt="image" src="https://user-images.githubusercontent.com/36752999/216319298-1444a62f-ba6b-4439-bb4f-2075fdf03291.png">
+
+3. Right now read user preferences permission is enough later on fmtm may need permission for modify the map option which should be updated on OSM_SCOPE variable on .env , Keep read_prefs for now
+
+4. Now Copy your Client ID , Client Secret and put it to `.env`
+
+### Create an `.env` File
 
 Environmental variables are used throughout this project. To get started, create `.env` file in the top level dir , Sample is `.env.example`
 
     cp .env.example .env
 
-Your env should look like this 
+Your env should look like this
 
-    # copy to .env and set variables
-    FLASK_ENV=testing
-    WEB_DOMAIN=fmtm.localhost
-    METRICS_DOMAIN=
-    METRICS_LOGIN=
-
-    DB_USER=fmtm
-    DB_PASSWORD=fmtm
-    DB_NAME=fmtm
-
-    FLASK_APP=src/web/__init__.py
-    FLASK_ENV=${FLASK_ENV}
-    WEB_DOMAIN=${WEB_DOMAIN}
-    API_URL=http://localhost:8000
-
-    # DB_URL is in the format: postgresql+psycopg2://{user}:{password}@{dockerhostname}:{port}
-    # Used for docker deployment
-    DB_URL = 'postgresql+psycopg2://fmtm:fmtm@db:5432'
-    # Used for local deployment
-    LOCAL_DB_URL = 'postgresql+psycopg2://fmtm:fmtm@localhost:5432/fmtm'
-
-    # DB variables needed for OSM
-    OSM_CLIENT_ID=
-    OSM_CLIENT_SECRET=
+    ODK_CENTRAL_URL=https://central-proxy
+    ODK_CENTRAL_USER=`<any_valid_email_address>`
+    ODK_CENTRAL_PASSWD=`<password_of_central_user>`
+    API_URL=http://127.0.0.1:8000
+    FRONTEND_SCHEME=http
+    FRONTEND_DOMAIN=localhost
+    OSM_CLIENT_ID=`<OSM_CLIENT_ID_FROM_ABOVE>`
+    OSM_CLIENT_SECRET=`<OSM_CLIENT_SECRET_FROM_ABOVE>`
     OSM_URL=https://www.openstreetmap.org
     OSM_SCOPE=read_prefs
-    OSM_LOGIN_REDIRECT_URI={API_URL}/auth/callback/
-    OSM_SECRET_KEY=
-
-
-### Setup OSM OAUTH 2.0
-
-The FMTM uses OAUTH2 with OSM to authenticate users. To properly configure your FMTM project, you will need to create keys for OSM. 
-
-1. Login to OSM , Click on My Settings and register your local fmtm backend app to Oauth2applications 
-
-2. Put your login redirect url as `http://127.0.0.1:8000/auth/callback/` , For Production replace the URL as production API Url 
-
-    <img width="716" alt="image" src="https://user-images.githubusercontent.com/36752999/216319298-1444a62f-ba6b-4439-bb4f-2075fdf03291.png">
-
-3.  Rightnow read user preferences permission is enough later on fmtm may need permission for modify the map option which should be updated on OSM_SCOPE     variable on .env , Keep read_prefs for now 
-
-4. Now Copy your Client ID , Client Secret and put it to `.env`
-
-5. Generate a Secret Key for you application (You can use any secure third party secret key generator) , For Development you can put random keys
+    OSM_LOGIN_REDIRECT_URI=http://127.0.0.1:8000/auth/callback/
+    OSM_SECRET_KEY=`<random_key_for_development>`
 
 ## Verify Setup
 
@@ -87,19 +62,20 @@ Once you have deployed, you will need to check that you can properly authenticat
 
 1. Navigate to `API_URL/docs`
 
-    Three endpoints are responsible for oauth 
+    Three endpoints are responsible for oauth
     <img width="698" alt="image" src="https://user-images.githubusercontent.com/36752999/216319601-949c4262-782f-4da4-ae26-dac81c141403.png">
-2. Hit `/auth/osm_login/` : This will give you the Login URL where you can supply your osm username/password 
 
-     Response should be like this : 
+2. Hit `/auth/osm_login/` : This will give you the Login URL where you can supply your osm username/password
+
+    Response should be like this :
 
         {"login_url": "https://www.openstreetmap.org/oauth2/authorize/?response_type=code&client_id=xxxx"}
 
-     Now Copy your login_url and hit it in new tab , you will be redirected to OSM for your LOGIN . Give FMTM necessary permission 
+    Now Copy your login_url and hit it in new tab , you will be redirected to OSM for your LOGIN . Give FMTM necessary permission
 
-     After successfull login , you will get your `access_token` for FMTM Copy it and now you can use it for rest of the endpoints that needs authorizations 
-     
-3. Check your access token : Hit `/auth/me/` and pass your `access_token` You should get your osm id , username and profile picture id 
+    After successfull login , you will get your `access_token` for FMTM Copy it and now you can use it for rest of the endpoints that needs authorizations
+
+3. Check your access token : Hit `/auth/me/` and pass your `access_token` You should get your osm id , username and profile picture id
 
 # Start Developing
 
@@ -109,6 +85,46 @@ Don't forget to review [Contribution](https://github.com/hotosm/fmtm/wiki/Contri
 
 ### Implement authorization on an endpoints
 
-To add authentication to an endpoint, import `login_required` from `auth` module  , you can use it as decorator or use fastapi `Depends(login_required)` on endpoints. 
+To add authentication to an endpoint, import `login_required` from `auth` module , you can use it as decorator or use fastapi `Depends(login_required)` on endpoints.
 
+## Backend Debugging
 
+1. Uncomment in docker-compose.yml:
+
+```yaml
+services:
+  api:
+    target: debug
+    ports:
+      - "5678:5678"
+```
+
+2. Re-build the docker image `docker compose build api`
+3. Start the docker container `docker compose up -d api` (the api startup will be halted until you connect a debugger)
+4. Set a debugger config in your IDE (e.g. VSCode) and start the debugger
+5. The API server will start up & any set breakpoints will trigger
+
+Example launch.json config for vscode:
+
+```
+{
+  "configurations": [
+    {
+      "name": "Remote - Server Debug",
+      "type": "python",
+      "request": "attach",
+      "host": "localhost",
+      "port": 5678,
+      "pathMappings": [
+        {
+          "localRoot": "${workspaceFolder}/src/backend",
+          "remoteRoot": "/app/backend"
+        }
+      ],
+      "justMyCode": false
+    }
+  ]
+}
+```
+
+> Note: Note: either port 5678 needs to be bound to your localhost, or the `host` parameter can be set to the container IP address.
