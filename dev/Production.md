@@ -40,17 +40,6 @@ Some can be updated manually, as required.
 > is served under, e.g. /api on the domain.
 > However, this isn't the recommended approach, and testing is minimal.
 
-##### CENTRAL_WEBHOOK_API_KEY
-
-- This variable allows central-webhook to make requests to the backend API.
-- We use this to update the feature/entity colours after mapping events occur.
-- Create an API Key for user `svcfmtm`, which will add the key to the database.
-  - To create an API key, first log in as the user to generate a cookie.
-  - Next visit the API docs page, then call endpoint:
-    `/integrations/api-key`, and save the result.
-- Set the key for the `CENTRAL_WEBHOOK_API_KEY` variable.
-- Restart the containers and this should allow the webhook to work.
-
 ##### S3_ACCESS_KEY & S3_SECRET_KEY
 
 > In most circumstances these variables should be provided
@@ -70,15 +59,6 @@ These can point to an externally hosted instance of ODK Central.
 Or ODK Central can be started as part of the Field-TM docker compose
 stack, and variables should be set accordingly.
 
-##### Changing The Default Organisation
-
-```dotenv
-DEFAULT_ORG_NAME=MdP
-DEFAULT_ORG_URL=https://mapadasperiferias.cidades.gov.br
-DEFAULT_ORG_EMAIL=snp.gab@cidades.gov.br
-DEFAULT_ORG_LOGO_URL=https://www.gov.br/cidades/pt-br/logo.png
-```
-
 #### Other Domains
 
 If you run Field-TM with ODK and Minio (S3) included, then the
@@ -88,9 +68,6 @@ domains will default to:
 ${FMTM_DOMAIN} --> Frontend
 api.${FMTM_DOMAIN} --> Backend
 odk.${FMTM_DOMAIN} --> ODK Central
-s3.${FMTM_DOMAIN} --> S3 / Minio
-sync.${FMTM_DOMAIN} --> The DB Sync Service
-mapper.${FMTM_DOMAIN} --> The Mapper UI
 ```
 
 These defaults can be overridden with respective environment variables:
@@ -98,9 +75,6 @@ These defaults can be overridden with respective environment variables:
 ```dotenv
 FMTM_API_DOMAIN
 FMTM_ODK_DOMAIN
-FMTM_S3_DOMAIN
-FMTM_SYNC_DOMAIN
-FMTM_MAPPER_DOMAIN
 ```
 
 ### Connecting to a remote database
